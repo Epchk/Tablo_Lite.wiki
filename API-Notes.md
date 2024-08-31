@@ -1,11 +1,13 @@
 Request:
 >GET http://192.168.89.120:8887/guide/programs?state=scheduled
+
 Response:
 >["/guide/programs/2903094"]
 
 Request:
 >POST http://192.168.89.120:8887/batch
 > body: ["/guide/programs/2903094"]
+
 Response:
 >{"/guide/programs/2903094":{"object_id":2903094,"path":"/guide/programs/2903094","schedule":{"rule":"all","channel_path":"/guide/channels/357007","offsets":{"start":0,"end":0,"source":"none"}},"schedule_rule":"all","config":{"title":"My Best Friend's Wedding","channel_path":"/guide/channels/357007","duration":9000,"kind":"once","once":{"year":2024,"month":8,"day":31,"hour":13,"minute":0,"timezone":"America/Toronto"}},"program":{"title":"My Best Friend's Wedding"},"show_counts":{"airing_count":1,"conflicted_count":0,"scheduled_count":1},"keep":{"rule":"none","count":null},"recordings_path":null}}
 
