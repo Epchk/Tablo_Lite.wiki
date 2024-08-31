@@ -88,7 +88,7 @@ Response:
 
 # scheduling from live tv listings
 
-This makes no sense. I can see where the request is made but not where it send the request to the API.
+The following was obtained using Web Developer tools to watch the flow of network activity when scheduling a recording through the live TV interface on the official web application. I can see where the request for details is made but not where it send the request to the API.
 
 > GET http://192.168.89.120:8887/views/guide/airings_by_channel?start=2024-08-31T21%3A00%3A00.000Z&duration=5400&channels[]=357012&channels[]=357007&channels[]=357011&channels[]=1867220&channels[]=357024&channels[]=357026&channels[]=2044360&channels[]=2044361
 
