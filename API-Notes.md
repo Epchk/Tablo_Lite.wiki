@@ -10,7 +10,8 @@ or
 
 `{ "scheduled": false }`
 
-_ENDPOINT_ is found by obtaining a list of already scheduled airings:
+* _TABLO-IP_ is the ip address of the device
+* _ENDPOINT_ is found by obtaining a list of already scheduled airings:
 
 >GET http://_TABLO-IP_:8885/guide/airings
 
