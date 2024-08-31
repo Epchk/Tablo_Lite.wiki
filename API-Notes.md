@@ -7,46 +7,6 @@ Response:
 Response:
 >{"/guide/programs/2903094":{"object_id":2903094,"path":"/guide/programs/2903094","schedule":{"rule":"all","channel_path":"/guide/channels/357007","offsets":{"start":0,"end":0,"source":"none"}},"schedule_rule":"all","config":{"title":"My Best Friend's Wedding","channel_path":"/guide/channels/357007","duration":9000,"kind":"once","once":{"year":2024,"month":8,"day":31,"hour":13,"minute":0,"timezone":"America/Toronto"}},"program":{"title":"My Best Friend's Wedding"},"show_counts":{"airing_count":1,"conflicted_count":0,"scheduled_count":1},"keep":{"rule":"none","count":null},"recordings_path":null}}
 
-> {"/guide/programs/2903094":{
-> 	"object_id":2903094,
-> 	"path":"/guide/programs/2903094",
-> 	"schedule":{
-> 		"rule":"all",
-> 		"channel_path":"/guide/channels/357007",
-> 		"offsets":{
-> 			"start":0,
-> 			"end":0,
-> 			"source":"none"
-> 	}},
-> 	"schedule_rule":"all",
-> 	"config":{
-> 		"title":"My Best Friend's Wedding",
-> 		"channel_path":"/guide/channels/357007",
-> 		"duration":9000,
-> 		"kind":"once",
-> 		"once":{
-> 			"year":2024,
-> 			"month":8,
-> 			"day":31,
-> 			"hour":13,
-> 			"minute":0,
-> 			"timezone":"America/Toronto"
-> 	}},
-> 	"program":{
-> 		"title":"My Best Friend's Wedding"
-> 	},
-> 	"show_counts":{
-> 		"airing_count":1,
-> 		"conflicted_count":0,
-> 		"scheduled_count":1
-> 	},
-> 	"keep":{
-> 		"rule":"none",
-> 		"count":null
-> 	},
-> 	"recordings_path":null
-> }}
-
 # scheduling from live tv listings
 
 This makes no sense. I can see where the request is made but not where it send the request to the API.
