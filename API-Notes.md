@@ -1,3 +1,77 @@
+# Enable/Disable a Scheduled Recording
+
+>PATCH http://_TABLO-IP_:8885/_ENDPOINT_
+
+with a body of:
+
+`{ "scheduled": true }`
+
+or
+
+`{ "scheduled": false }`
+
+_ENDPOINT_ is found by obtaining a list of already scheduled airings:
+
+>GET http://_TABLO-IP_:8885/guide/airings
+
+and looks like:
+
+>[
+>  "/guide/series/episodes/2271819",
+>  "/guide/movies/airings/2267295",
+>  "/guide/sports/events/2265867",
+>  "/guide/programs/airings/2903095"
+>]
+
+* "series", "movies", "sports" all require a guide subscription
+* "programs" are manually scheduled
+
+# Creating a NEW Scheduled Recording
+
+It appears that issuing a PATCH to a channel triggers an unauthorized error (as opposed to a not_found error). This might indicate that this is at least one way that a new schedule could be created. (or it just won't work).
+
+`curl -v -X PATCH "http://_TABLO-IP_:8885/guide/channels/_CHANNEL-ID_" -d '{ "scheduled": true }'; echo`
+
+`> PATCH /guide/channels/_CHANNEL-ID_ HTTP/1.1`
+
+`> Host: <tablo_ip>:8885`
+
+`> User-Agent: curl/8.9.1`
+
+`> Accept: */*`
+
+`> Content-Length: 21`
+
+`> Content-Type: application/x-www-form-urlencoded`
+
+`>`
+
+`* upload completely sent off: 21 bytes`
+
+`* HTTP 1.0, assume close after body`
+
+`< HTTP/1.0 401 Unauthorized`
+
+`< content-type: application/json`
+
+`< content-length: 87`
+
+`<`
+
+`* shutting down connection #0`
+
+`{"error":{"code":"unauthorized","details":null,"description":"Authentication failure"}}`
+
+* _TABLO-IP_ is the ip address of the device
+* _CHANNEL-ID_ is obtained using a get request to the /guide/channels endpoint.
+
+# References
+
+* ![Tablo API Introduction - Unofficial](https://jessedp.github.io/tablo-api-docs/#tablo-api-introduction)
+
+
+# Random Notes (probably incoherent)
+
 Request:
 >GET http://192.168.89.120:8887/guide/programs?state=scheduled
 
