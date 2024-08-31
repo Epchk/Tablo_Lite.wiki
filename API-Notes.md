@@ -1,7 +1,9 @@
+Request:
 >GET http://192.168.89.120:8887/guide/programs?state=scheduled
 Response:
 >["/guide/programs/2903094"]
 
+Request:
 >POST http://192.168.89.120:8887/batch
 > body: ["/guide/programs/2903094"]
 Response:
