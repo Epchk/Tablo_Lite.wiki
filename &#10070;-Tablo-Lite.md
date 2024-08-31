@@ -1,5 +1,3 @@
-# &#10070; Tablo Lite
-
 ## Installation
 
 Currently the entire Tablo Lite application is a single html file. Save the index.html file from the repository to your web server or even local drive and load it from a web browser. Note that the web browser must be on the same subnet as the Tablo device you want to control with it.
