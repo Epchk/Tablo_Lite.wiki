@@ -1,4 +1,4 @@
-* [[batch endpoint]]
+* [[Endpoint: /batch]]
 
 # Enable/Disable a Scheduled Recording
 
