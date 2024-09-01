@@ -1,3 +1,5 @@
+* [[batch endpoint]]
+
 # Enable/Disable a Scheduled Recording
 
 >PATCH http://_TABLO-IP_:8885/_ENDPOINT_
