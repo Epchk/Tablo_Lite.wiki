@@ -15,7 +15,7 @@ or
 
 >GET http://_TABLO-IP_:8885/guide/airings
 
-and looks like:
+The response looks like:
 
 >[
 >  "/guide/series/episodes/2271819",
