@@ -68,7 +68,7 @@ It appears that issuing a PATCH to a channel triggers an unauthorized error (as 
 
 # References
 
-* [Tablo API Introduction - unofficial](https://jessedp.github.io/tablo-api-docs/#tablo-api-introduction))
+* [Tablo API Introduction - unofficial](https://jessedp.github.io/tablo-api-docs/#tablo-api-introduction)
 
 
 # Random Notes (probably incoherent)
