@@ -74,13 +74,13 @@ It appears that issuing a PATCH to a channel triggers an unauthorized error (as 
 # Random Notes (probably incoherent)
 
 Request:
->GET http://192.168.89.120:8887/guide/programs?state=scheduled
+>GET http[]()://192.168.89.120:8887/guide/programs?state=scheduled
 
 Response:
 >["/guide/programs/2903094"]
 
 Request:
->POST http://192.168.89.120:8887/batch
+>POST http[]()://192.168.89.120:8887/batch
 > body: ["/guide/programs/2903094"]
 
 Response:
@@ -90,7 +90,7 @@ Response:
 
 The following was obtained using Web Developer tools to watch the flow of network activity when scheduling a recording through the live TV interface on the official web application. I can see where the request for details is made but not where it send the request to the API.
 
-> GET http://192.168.89.120:8887/views/guide/airings_by_channel?start=2024-08-31T21%3A00%3A00.000Z&duration=5400&channels[]=357012&channels[]=357007&channels[]=357011&channels[]=1867220&channels[]=357024&channels[]=357026&channels[]=2044360&channels[]=2044361
+> GET http[]()://192.168.89.120:8887/views/guide/airings_by_channel?start=2024-08-31T21%3A00%3A00.000Z&duration=5400&channels[]=357012&channels[]=357007&channels[]=357011&channels[]=1867220&channels[]=357024&channels[]=357026&channels[]=2044360&channels[]=2044361
 
 
 Error: this.requestMonitor is undefined undefined
