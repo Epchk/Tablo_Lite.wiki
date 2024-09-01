@@ -24,7 +24,7 @@ The video is displayed in a 1280x720 (720p) window.
 
 Recordings will stop automatically when they are done. To end them early press the "Stop" button before switching to a different view.
 
-Live TV will not stop automatically. To end the TV stream, press the "Stop" button before switching to a different view.
+Live TV will not stop automatically. To end the TV stream, press the "Stop" button before switching to a different view. You may notice that there is no guide data available in the channel listing. This is by design. You can get integrated guide data from the official [my.tablotv.com](http://my.tablotv.com) UI. If you want guide data and to use the Tablo Lite app, you can look for [3rd party guide listings](Guide-Data).
 
 Closing the browser window/tab will also stop the stream/recording.
 
