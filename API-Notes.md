@@ -11,7 +11,7 @@ or
 `{ "scheduled": false }`
 
 * _TABLO-IP_ is the ip address of the device
-* _ENDPOINT_ is found by obtaining a list of already scheduled airings:
+* _ENDPOINT_ is found by obtaining a list of already scheduled airings and using one of the returned endpoints:
 
 >GET http://_TABLO-IP_:8885/guide/airings
 
