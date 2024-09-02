@@ -32,19 +32,11 @@ The response looks like:
 
 ## Creating a NEW Scheduled Recording
 
-I can almost create a new scheduled recording. If only I could figure out the details I need.
-
-`curl -v -X POST "http://TABLO_IP:8885/guide/programs" -d '{"duration":1800,"channel":"/guide/channels/357012","title":"new test recording","kind":"guide"}';`
+`curl -v -X POST "http://192.168.89.120:8885/guide/programs" -d '{"schedule":{"rule":"all","offsets":{"start":0,"end":0,"source":"none"}},"schedule_rule":"all","config":{"title":"test","channel_path":"/guide/channels/357025","duration":3600,"kind":"once","once":{"year":2025,"month":9,"day":2,"hour":20,"minute":0,"timezone":"America/Toronto"}},"program":{"title":"test"},"show_counts":{"airing_count":1,"conflicted_count":0,"scheduled_count":1},"keep":{"rule":"none","count":null},"recordings_path":null}'; echo`
 
 results in
 
->{"error":{"code":"invalid_post_data","details":"title,duration,channel,kind","description":"Missing one or more required data items."}}
-
-* _title_ should just be a string. it's usually called _show_title_
-* _channel_ might be the path to a channel element OR just the number (I've tried both) It's usually called _channel_path_
-* _duration_ is always measured in seconds anywhere else it shows up in the REST API
-* _kind_ this might be the subscription type from _/account/subscription_ since that appears to be the only other place I've found a "kind".
-
+`{"object_id":2904491,"path":"/guide/programs/2904491","schedule":{"rule":"all","channel_path":"/guide/channels/357025","offsets":{"start":0,"end":0,"source":"none"}},"schedule_rule":"all","config":{"title":"test","channel_path":"/guide/channels/357025","duration":3600,"kind":"once","once":{"year":2025,"month":9,"day":2,"hour":20,"minute":0,"timezone":"America/Toronto"}},"program":{"title":"test"},"show_counts":{"airing_count":1,"conflicted_count":0,"scheduled_count":1},"keep":{"rule":"none","count":null},"recordings_path":null}`
 
 # References
 
