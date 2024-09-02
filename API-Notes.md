@@ -34,7 +34,7 @@ The response looks like:
 
 I can almost create a new scheduled recording. If only I could figure out the details I need.
 
-`curl -v -X POST "http://TABLO_IP:8885/guide/programs" -d '{"duration":1800,"channel":"/guide/channels/357012","title":"new test recording","kind":"once"}';`
+`curl -v -X POST "http://TABLO_IP:8885/guide/programs" -d '{"duration":1800,"channel":"/guide/channels/357012","title":"new test recording","kind":"guide"}';`
 
 results in
 
@@ -43,7 +43,7 @@ results in
 * _title_ should just be a string. it's usually called _show_title_
 * _channel_ might be the path to a channel element OR just the number (I've tried both) It's usually called _channel_path_
 * _duration_ is always measured in seconds anywhere else it shows up in the REST API
-* _kind_ I have no idea what this is supposed to be since it doesn't show up anywhere else.
+* _kind_ this might be the subscription type from _/account/subscription_ since that appears to be the only other place I've found a "kind".
 
 
 # References
