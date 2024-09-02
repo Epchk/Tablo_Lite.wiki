@@ -34,7 +34,7 @@ The response looks like:
 
 I can almost create a new scheduled recording. If only I could figure out the details I need.
 
-`curl -v -X POST "http://TABLO_IP:8885/guide/programs" -d '{"duration":1800,"channel":"/guide/channels/357012","title":"NEW TEST POST","kind":"once"}';`
+`curl -v -X POST "http://TABLO_IP:8885/guide/programs" -d '{"duration":1800,"channel":"/guide/channels/357012","title":"new test recording","kind":"once"}';`
 
 results in
 
