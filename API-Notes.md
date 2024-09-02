@@ -1,6 +1,7 @@
 * [[Endpoint: /batch]]
 
-# Enable/Disable a Scheduled Recording
+#Notes
+## Enable/Disable a Scheduled Recording
 
 >PATCH http://_TABLO-IP_:8885/_ENDPOINT_
 
@@ -29,7 +30,21 @@ The response looks like:
 * "series", "movies", "sports" all require a guide subscription
 * "programs" are manually scheduled
 
-# Creating a NEW Scheduled Recording
+## Creating a NEW Scheduled Recording
+
+I can almost create a new scheduled recording. If only I could figure out the details I need.
+
+`curl -v -X POST "http://TABLO_IP:8885/guide/programs" -d '{"duration":1800,"channel":"/guide/channels/357012","title":"NEW TEST POST","kind":"once"}';`
+
+results in
+
+`{"error":{"code":"invalid_post_data","details":"title,duration,channel,kind","description":"Missing one or more required data items."}}'
+
+* _title_ should just be a string. it's usually called _show_title_
+* _channel_ might be the path to a channel element OR just the number (I've tried both) It's usually called _channel_path_
+* _duration_ is always measured in seconds anywhere else it shows up in the REST API
+* _kind_ I have no idea what this is supposed to be since it doesn't show up anywhere else.
+### OLD NOTES
 
 It appears that issuing a PATCH to a channel triggers an unauthorized error (as opposed to a not_found error). This might indicate that this is at least one way that a new schedule could be created. (or it just won't work).
 
@@ -88,7 +103,7 @@ Request:
 Response:
 >{"/guide/programs/2903094":{"object_id":2903094,"path":"/guide/programs/2903094","schedule":{"rule":"all","channel_path":"/guide/channels/357007","offsets":{"start":0,"end":0,"source":"none"}},"schedule_rule":"all","config":{"title":"My Best Friend's Wedding","channel_path":"/guide/channels/357007","duration":9000,"kind":"once","once":{"year":2024,"month":8,"day":31,"hour":13,"minute":0,"timezone":"America/Toronto"}},"program":{"title":"My Best Friend's Wedding"},"show_counts":{"airing_count":1,"conflicted_count":0,"scheduled_count":1},"keep":{"rule":"none","count":null},"recordings_path":null}}
 
-# scheduling from live tv listings
+## scheduling from live tv listings
 
 The following was obtained using Web Developer tools to watch the flow of network activity when scheduling a recording through the live TV interface on the official web application. I can see where the request for details is made but not where it send the request to the API.
 
