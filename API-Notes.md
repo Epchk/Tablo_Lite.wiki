@@ -38,7 +38,7 @@ I can almost create a new scheduled recording. If only I could figure out the de
 
 results in
 
-`{"error":{"code":"invalid_post_data","details":"title,duration,channel,kind","description":"Missing one or more required data items."}}'
+>{"error":{"code":"invalid_post_data","details":"title,duration,channel,kind","description":"Missing one or more required data items."}}
 
 * _title_ should just be a string. it's usually called _show_title_
 * _channel_ might be the path to a channel element OR just the number (I've tried both) It's usually called _channel_path_
