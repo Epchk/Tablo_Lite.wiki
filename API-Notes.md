@@ -44,44 +44,7 @@ results in
 * _channel_ might be the path to a channel element OR just the number (I've tried both) It's usually called _channel_path_
 * _duration_ is always measured in seconds anywhere else it shows up in the REST API
 * _kind_ I have no idea what this is supposed to be since it doesn't show up anywhere else.
-### OLD NOTES
 
-It appears that issuing a PATCH to a channel triggers an unauthorized error (as opposed to a not_found error). This might indicate that this is at least one way that a new schedule could be created. (or it just won't work).
-
-`curl -v -X PATCH "http://_TABLO-IP_:8885/guide/channels/_CHANNEL-ID_" -d '{ "scheduled": true }'; echo`
-
-`> PATCH /guide/channels/_CHANNEL-ID_ HTTP/1.1`
-
-`> Host: <tablo_ip>:8885`
-
-`> User-Agent: curl/8.9.1`
-
-`> Accept: */*`
-
-`> Content-Length: 21`
-
-`> Content-Type: application/x-www-form-urlencoded`
-
-`>`
-
-`* upload completely sent off: 21 bytes`
-
-`* HTTP 1.0, assume close after body`
-
-`< HTTP/1.0 401 Unauthorized`
-
-`< content-type: application/json`
-
-`< content-length: 87`
-
-`<`
-
-`* shutting down connection #0`
-
-`{"error":{"code":"unauthorized","details":null,"description":"Authentication failure"}}`
-
-* _TABLO-IP_ is the ip address of the device
-* _CHANNEL-ID_ is obtained using a get request to the /guide/channels endpoint.
 
 # References
 
