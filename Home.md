@@ -30,6 +30,10 @@ Closing the browser window/tab will also stop the stream/recording.
 
 There is no functionality for saving your place or watch history.
 
+## References
+
+* [[tablo_ota API]] = JavaScript API created for Tablo Lite.
+
 ## Copyright
 
 The Tablo Lite single page is released under the Apache 2.0 license. This license was chosen because the hls.js video player library uses that same license and is needed for the video player part to work.
