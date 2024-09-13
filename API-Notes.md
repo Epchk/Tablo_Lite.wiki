@@ -1,3 +1,9 @@
+# Raw API Calls
+
+## Startup
+
+* [[api.tablotv.com/assocserver/getinfo]]
+
 * [[Endpoint: /batch]]
 
 #Notes
