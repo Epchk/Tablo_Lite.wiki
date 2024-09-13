@@ -4,7 +4,7 @@
 
 * [[api.tablotv.com/assocserver/getinfo]]
 * [[GET /server/capabilities]]
-* [[GET api.tablotv.com/assocserver/getiptoken/]]
+* [[GET /server/info]]
 
 * [[Endpoint: /batch]]
 
