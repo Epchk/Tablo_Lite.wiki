@@ -5,6 +5,11 @@
 * [[api.tablotv.com/assocserver/getinfo]]
 * [[GET /server/capabilities]]
 * [[GET /server/info]]
+* [[GET /server/guide/status]]
+* [[GET /storage/info]]
+* [[GET /server/update/info]]
+* [[GET /server/tuners]]
+
 
 * [[Endpoint: /batch]]
 
