@@ -3,6 +3,7 @@
 ## Startup
 
 * [[api.tablotv.com/assocserver/getinfo]]
+* [[http://192.168.89.120:8887/server/capabilities]]
 
 * [[Endpoint: /batch]]
 
