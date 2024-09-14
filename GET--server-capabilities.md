@@ -1,4 +1,4 @@
-# http://_tablo_:8885/server/capabilities`
+# http://_tablo_:8885/server/capabilities
 
 ```json
 {
