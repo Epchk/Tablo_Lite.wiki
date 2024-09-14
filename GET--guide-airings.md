@@ -8,6 +8,7 @@ Provides a list of scheduled airings to record
 
 # GET /guide/programs/airings/2905945
 
+```json
 {
    "path":"/guide/programs/airings/2905945",
    "object_id":2905945,
