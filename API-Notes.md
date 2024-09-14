@@ -1,6 +1,6 @@
 # Public TabloTV API Calls
 
-The TabloTV device provides a REST API listener on port 8885.
+The TabloTV device provides a REST API listener on port 8885. A public API is provided to help your program find the available tablotv devices on your local network.
 
 * [[GET api.tablotv.com/assocserver/getinfo]]
 
