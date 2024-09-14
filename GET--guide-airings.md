@@ -1,0 +1,48 @@
+Provides a list of scheduled airings to record
+```json
+[
+   "/guide/programs/airings/2005003",
+   "/guide/programs/airings/2905945"
+]
+```
+
+# GET /guide/programs/airings/2905945
+
+{
+   "path":"/guide/programs/airings/2905945",
+   "object_id":2905945,
+   "program_path":"/guide/programs/2905944",
+   "airing_details":{
+      "datetime":"2030-01-01T04:59Z",
+      "duration":3660,
+      "channel_path":"/guide/channels/357025",
+      "channel":{
+         "object_id":357025,
+         "path":"/guide/channels/357025",
+         "channel":{
+            call_sign":"CITY",
+            "call_sign_src":"CITY",
+            "major":57,
+            "minor":1,
+            "network":"CITYDT",
+            "resolution":"hd_1080",
+            "favourite":false,
+            "tms_station_id":"34200",
+            "tms_affiliate_id":"34200",
+            "source":"ota"
+         }
+      },
+      "show_title":"2030 New Year's Special"
+   },
+   "schedule":{
+      "state":"scheduled",
+      "qualifier":"show",
+      "skip_reason":"none",
+      "offsets":{
+         "start":0,
+         "end":0,
+         "source":"none"
+      }
+   }
+}
+```
