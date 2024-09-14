@@ -41,9 +41,6 @@ The TabloTV device provides a REST API listener on port 8885.
 
 # Old Notes
 
-* [[Endpoint: /batch]]
-
-#Notes
 ## Enable/Disable a Scheduled Recording
 
 >PATCH http://_TABLO-IP_:8885/_ENDPOINT_
