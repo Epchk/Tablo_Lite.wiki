@@ -6,7 +6,7 @@
    "version":"2.2.42",
    "local_address":"XXX.XXX.XXX.XXX",
    "setup_completed":true,
-   "build_number":XXXXXXX,
+   "build_number":0000000,
    "model":{
       "wifi":true,
       "tuners":2,
