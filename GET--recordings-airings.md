@@ -61,3 +61,7 @@
    "user_info":{"position":0,"watched":false,"protected":false}
 }
 ```
+
+# GET /images/45869
+
+The image_id from the recording details provide above returns a small jpeg image from the recording.
