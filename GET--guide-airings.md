@@ -21,7 +21,7 @@ Provides a list of scheduled airings to record
          "object_id":357025,
          "path":"/guide/channels/357025",
          "channel":{
-            call_sign":"CITY",
+            "call_sign":"CITY",
             "call_sign_src":"CITY",
             "major":57,
             "minor":1,
