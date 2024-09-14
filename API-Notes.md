@@ -1,15 +1,45 @@
-# Raw API Calls
+# Public TabloTV API Calls
 
-## Startup
+The TabloTV device provides a REST API listener on port 8885.
 
 * [[GET api.tablotv.com/assocserver/getinfo]]
+
+## Account
+
+* [[GET /account/subscription]]
+
+## Server
+
 * [[GET /server/capabilities]]
 * [[GET /server/info]]
-* [[GET /server/guide/status]]
-* [[GET /storage/info]]
 * [[GET /server/update/info]]
 * [[GET /server/tuners]]
+* [[GET /server/harddrives]]
+* [[GET /server/guide/status]]
 
+## Guide
+
+* [[GET /guide/channels]]
+* [[GET /guide/airings]]
+* [[POST /guide/programs]]
+
+## Storage
+
+* [[GET /storage/info]]
+
+## Recordings
+
+* [[GET /recordings/airings]]
+
+## Settings
+
+* [[GET /settings/info]]
+
+## Batch
+
+* [[POST /batch]]
+
+# Old Notes
 
 * [[Endpoint: /batch]]
 
