@@ -32,7 +32,8 @@ There is no functionality for saving your place or watch history.
 
 ## References
 
-* [[tablo_ota API]] = JavaScript API created for Tablo Lite.
+* [[tablo_ota API]] -- JavaScript API created for Tablo Lite.
+* [[Tablo REST API Notes]] -- Notes on using the public REST API on the TabloTV device.
 
 ## Copyright
 
