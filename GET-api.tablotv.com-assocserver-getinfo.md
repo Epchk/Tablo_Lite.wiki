@@ -1,3 +1,25 @@
 `GET https://api.tablotv.com/assocserver/getipinfo/`
 
-`{"success": true, "cpes": [{"serverid": "SID_5087B800B365", "host": "", "name": "Tablo", "board": "dual", "server_version": "2.2.42rc2225809", "public_ip": "104.195.208.164", "private_ip": "192.168.89.120", "http": null, "ssl": null, "slip": null, "roku": null, "last_seen": "2024-09-13 16:47:33.747932+00:00", "modified": "2024-09-13 16:47:33.758303+00:00", "inserted": "2017-01-02 21:23:39.627941+00:00"}]}`
+```json
+{
+   "success": true,
+   "cpes": [
+      {
+         "serverid": "SID_XXXXXXXXXXXX", 
+         "host": "",
+         "name": "Tablo", 
+         "board": "dual", 
+         "server_version": "2.2.42rc2225809", 
+         "public_ip": "XXX.XXX.XXX.XXX", 
+         "private_ip": "YYY.YYY.YYY.YYY", 
+         "http": null, 
+         "ssl": null, 
+         "slip": null, 
+         "roku": null, 
+         "last_seen": "YYYY-MM-DD HH:MM:SS.SSSSSS+00:00", 
+         "modified": "YYYY-MM-DD HH:MM:SS.SSSSSS+00:00", 
+         "inserted": "YYYY-MM-DD HH:MM:SS.SSSSSS+00:00"
+      }
+   ]
+}
+```
