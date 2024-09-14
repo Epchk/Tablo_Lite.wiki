@@ -1,0 +1,20 @@
+```json
+{
+   "server_id":"SID_XXXXXXXXXXXX",
+   "name":"Tablo",
+   "timezone":"",
+   "version":"2.2.42",
+   "local_address":"XXX.XXX.XXX.XXX",
+   "setup_completed":true,
+   "build_number":XXXXXXX,
+   "model":{
+      "wifi":true,
+      "tuners":2,
+      "type":"dual",
+      "name":"Tablo 2-Tuner"
+   },
+   "availability":"ready",
+   "cache_key":"XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX",
+   "product":"tablo"
+}
+```
