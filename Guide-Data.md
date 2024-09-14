@@ -2,3 +2,4 @@ The Tablo Lite web app intentionally does not include guide data because it is i
 
 * https://www.ontvtonight.com/ca/guide/
 * https://www.tvpassport.com/tv-listings
+* https://tvlistings.zap2it.com/
