@@ -1,0 +1,12 @@
+```json
+{
+   "details":null,
+   "available_update":null,
+   "last_checked":"YYYY-MM-DDTHH:MM:SSZ",
+   "last_update":null,
+   "sequence":["downloading","installing","rebooting"],
+   "current_step":null,
+   "state":"none",
+   "error":null
+}
+```
