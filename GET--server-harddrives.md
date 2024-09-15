@@ -1,3 +1,12 @@
+Status of connected hard drives. 
+
+* _return_[0].name - the name the hard drive reports
+* _return_[0].size_mib - the total capacity in megabytes
+* _return_[0].usage - how much has been used in megabytes
+* _return_[0].free - how much is still available in megabytes
+
+# http://_tablo_:8885/server/harddrives
+
 ```json
 [
    {
