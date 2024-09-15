@@ -2,7 +2,7 @@ Provides useful information about the subscription used by the TabloTV device.
 
 * _returned_.subscriptions[0].state = "expired" means that there is no currently active subscription for Guide data.
 
-! http://tablo:8885/account/subscription
+# http://tablo:8885/account/subscription
 
 ```json
 {
