@@ -12,7 +12,7 @@ This web app will run without an Internet connection (although I'm not sure how 
 
 1. You can get hls.js from the [HLS.js repository](https://github.com/video-dev/hls.js/)
 2. Then change the src where index.html picks up that javascript library `<script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>`
-2.1. If you store it in the same place as the index.html file it should look like `<script src="hls.js"></script>`
+   1. If you store it in the same place as the index.html file it should look like `<script src="hls.js"></script>`
 
 ## Usage
 
