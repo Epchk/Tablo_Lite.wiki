@@ -54,3 +54,19 @@ Get details about a specific airing to be recorded.
    }
 }
 ```
+
+# Series, Movies, and Sports
+
+>GET http://_TABLO-IP_:8885/guide/airings
+
+* "series", "movies", "sports" all require a guide subscription
+* "programs" are manually scheduled
+
+```json
+[
+  "/guide/series/episodes/2271819",
+  "/guide/movies/airings/2267295",
+  "/guide/sports/events/2265867",
+  "/guide/programs/airings/2903095"
+]
+```
