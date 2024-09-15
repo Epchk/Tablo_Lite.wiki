@@ -2,7 +2,7 @@
 
 _this page is a work in progress_
 
-## function tsetIPv4Addr(ip_address)
+## function setTabloIP(ip_address)
 
 Set the IPv4 Address of the Tablo device.
 
