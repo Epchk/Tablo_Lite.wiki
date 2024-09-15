@@ -1,7 +1,8 @@
 The PATCH method can be used to change a setting.
 
-`PATCH /settings/info`
-`Body: {"livetv_quality":"/settings/recording_qualities/8"}`
+# http://_tablo_:8885/settings/info
+
+**Body:** `{"livetv_quality":"/settings/recording_qualities/8"}`
 
 ```json
 {
