@@ -1,3 +1,5 @@
+Public API provided by the vendor to identify the Tablo device(s) on your local network.
+
 `GET https://api.tablotv.com/assocserver/getipinfo/`
 
 ```json
