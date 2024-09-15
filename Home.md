@@ -6,6 +6,13 @@ The first time you load the Tablo Lite web page in a web browser, the Tablo Lite
 
 If you need to rerun the setup, delete the cookie.
 
+### Fully Offline
+
+This web app will run without an Internet connection (although I'm not sure how long your Tablo device can handle it). To run fully offline, you need to get a copy of the hls.js video player library and change where the index.html file of Tablo Lite looks for it.
+
+1. You can get hls.js from the [HLS.js repository](https://github.com/video-dev/hls.js/)
+2. Then change the src where index.html picks up that javascript library `<script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>`
+
 ## Usage
 
 There are a series of icons along the left of the screen that are used to access the Tablo Lite functionality:
