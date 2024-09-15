@@ -1,4 +1,9 @@
-Provides a list of scheduled airings to record
+Information about schedules for recordings.
+
+# http://_tablo_:8885/guide/airings
+
+Provides a list of scheduled airings to be record. This is the list of scheduled recordings that haven't started yet.
+
 ```json
 [
    "/guide/programs/airings/2005003",
@@ -7,6 +12,8 @@ Provides a list of scheduled airings to record
 ```
 
 # GET /guide/programs/airings/2905945
+
+Get details about a specific airing to be recorded.
 
 ```json
 {
