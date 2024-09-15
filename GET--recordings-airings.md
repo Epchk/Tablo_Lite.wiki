@@ -1,3 +1,9 @@
+Returns information about the completed recordings.
+
+# http://_tablo_:8885/recordings/programs/airings
+
+Returns a list of paths to the details for each recording.
+
 ```json
 [
    "/recordings/programs/airings/2908281",
@@ -7,8 +13,9 @@
 ]
 ```
 
-# GET /recordings/programs/airings/45850
+# http://_tablo_:8885/recordings/programs/airings/45850
 
+Probing a specific path from the list returns details about a specific recording.
 ```json
 {
    "path":"/recordings/programs/airings/45850",
@@ -62,6 +69,8 @@
 }
 ```
 
-# GET /images/45869
+# http://_tablo_:8885/images/45869
+
+The path to an image from the recording. Suitable as an icon for the recording itself.
 
 The image_id from the recording details provide above returns a small jpeg image from the recording.
