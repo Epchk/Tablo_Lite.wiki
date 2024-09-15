@@ -18,7 +18,7 @@ Posting a properly formatted JSON data structure to the /guide/programs endpoint
    "config":{
       "title":"test",
       "channel_path":"/guide/channels/NNNNNN",
-      "duration":SSSSSS,
+      "duration":3600,
       "kind":"once",
       "once":{"year":2038,"month":1,"day":19,"hour":3,"minute":14,"timezone":"America/Toronto"}
    },
