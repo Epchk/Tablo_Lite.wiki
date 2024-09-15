@@ -6,7 +6,7 @@ _this page is a work in progress_
 
 Set the IPv4 Address of the Tablo device.
 
-`tsetIPv4Addr("192.168.1.10");`
+`setTabloIP("192.168.1.10");`
 
 ## async function tgetChannelList()
 
