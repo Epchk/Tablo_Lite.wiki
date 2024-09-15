@@ -1,3 +1,7 @@
+Status of the device's current update cycle.
+
+# http://_tablo_:8885/server/update/info
+
 ```json
 {
    "details":null,
