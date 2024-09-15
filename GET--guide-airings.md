@@ -57,10 +57,7 @@ Get details about a specific airing to be recorded.
 
 # Series, Movies, and Sports
 
->GET http://_TABLO-IP_:8885/guide/airings
-
-* "series", "movies", "sports" all require a guide subscription
-* "programs" are manually scheduled
+`http://_TABLO-IP_:8885/guide/airings`
 
 ```json
 [
@@ -70,3 +67,6 @@ Get details about a specific airing to be recorded.
   "/guide/programs/airings/2903095"
 ]
 ```
+
+* "series", "movies", "sports" all require a guide subscription
+* "programs" are manually scheduled
