@@ -1,6 +1,6 @@
 Provides useful information about the subscription used by the TabloTV device.
 
-* _rv_.subscriptions[0].state = "expired" means that there is no currently active subscription for Guide data.
+* _returned_.subscriptions[0].state = "expired" means that there is no currently active subscription for Guide data.
 
 `GET /account/subscription`
 
