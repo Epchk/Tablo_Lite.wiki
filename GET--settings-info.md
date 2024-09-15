@@ -1,3 +1,7 @@
+# http://_tablo_:8885/settings/info
+
+Returns system settings. These may be changed using the PATCH method with the altered values in the body.
+
 ```json
 {
    "led":"dim",
@@ -13,7 +17,9 @@
 }
 ```
 
-# GET /settings/recording_qualities
+# http://_tablo_:8885/settings/recording_qualities
+
+Returns a list of the paths to support recording (and streaming) qualities available on the device.
 
 ```json
 [
@@ -25,7 +31,9 @@
 ]
 ```
 
-# GET /settings/recording_qualities/10
+# http://_tablo_:8885/settings/recording_qualities/10
+
+Returns details about a specific recording quality.
 
 ```json
 {
