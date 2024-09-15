@@ -35,4 +35,4 @@ Posting a properly formatted JSON data structure to the /guide/programs endpoint
 }
 ```
 
-//NOTE:// The 2-Tuner Tablo (and probably others) suffer from the "Year 2038" problem and so will not record anything after 3:14AM UTC on January 19, 2038.
+_NOTE:_ The 2-Tuner Tablo (and probably others) suffer from the "Year 2038" problem and so will not record anything after 3:14AM UTC on January 19, 2038.
