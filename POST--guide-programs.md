@@ -3,6 +3,11 @@ Posting a properly formatted JSON data structure to the /guide/programs endpoint
 * _body_.config.channel_path = a path returned from /guide/channels
 * _body_.config.duration = the number of seconds to record. 
    - 1800 = 30min,
+   - 3600 = 1 hour,
+   - 5400 = 90 minutes,
+   - 7200 = 2 hours,
+   - 9000 = 2.5 hours,
+   - 10800 = 3 hours
 * _body_.config.once = the date and time to start the recording
 * _body_.title = the title to give the recording
 
