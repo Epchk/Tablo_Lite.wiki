@@ -28,7 +28,7 @@ There are a series of icons along the left of the screen that are used to access
 
 The Tablo Lite application supports watching of live TV from the channel list on the Home screen or recordings from the Recordings screen. Clicking on an appropriate link from either of those screens switches to the Watch screen and starts loading the video/stream from the Tablo.
 
-The video is displayed in a 1280x720 (720p) window.
+The video section dynamically adjusts the side of the playing video to suit the width of the browser window (in an upcoming release).
 
 Recordings will stop automatically when they are done. To end them early press the "Stop" button before switching to a different view.
 
