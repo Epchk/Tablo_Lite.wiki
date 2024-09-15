@@ -7,7 +7,8 @@ Posting a properly formatted JSON data structure to the /guide/programs endpoint
 
 # http://_tablo_:8885/guide/programs
 **Method: POST**
-**Body:**```json
+**Body:**
+```json
 {
    "schedule":{
       "rule":"all",
