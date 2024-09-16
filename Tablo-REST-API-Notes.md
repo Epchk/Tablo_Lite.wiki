@@ -45,6 +45,10 @@ The TabloTV device provides a REST API listener on port 8885. A public API is pr
 
 * [[GET /notifications/stream]]
 
+## PVR
+
+* [[GET /pvr]]
+
 # Old Notes
 
 ## Enable/Disable a Scheduled Recording
