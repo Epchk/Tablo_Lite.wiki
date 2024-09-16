@@ -40,3 +40,4 @@ Returns a list of the paths to support live (or recording) streaming qualities a
    "/settings/recording_qualities/3",
    "/settings/recording_qualities/2"
 ]
+```
