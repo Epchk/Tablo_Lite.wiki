@@ -1,6 +1,6 @@
 # http://_tablo_:18080/pvr
 
-Direct read-only access to internal storage where the recordings are saved.
+Direct read-only access to internal storage, including where the recordings are saved.
 
 ```
 
