@@ -46,3 +46,17 @@ Returns details about a specific recording quality.
 }
 
 ```
+
+# http://_tablo_:8885/settings/recording_qualities/live
+
+Returns a list of the paths to support live streaming qualities available on the device.
+
+```json
+[
+   "/settings/recording_qualities/10",
+   "/settings/recording_qualities/8",
+   "/settings/recording_qualities/5",
+   "/settings/recording_qualities/3",
+   "/settings/recording_qualities/2"
+]
+```
