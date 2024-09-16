@@ -23,6 +23,7 @@ The TabloTV device provides a REST API listener on port 8885. A public API is pr
 * [[GET /guide/channels]]
 * [[GET /guide/airings]]
 * [[POST /guide/programs]]
+* GET /guide/shows
 
 ## Storage
 
