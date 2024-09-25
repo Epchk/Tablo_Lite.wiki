@@ -2,7 +2,7 @@
 
 A single page simple web UI for the Tablo OTA PVR device made by Nuvyyo LLC.
 
-| Setup | Usage | API |
+| [[Setup]] | [[Usage]] | [[API]] |
 |---|---|---|
 
 ## Setup
