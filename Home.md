@@ -1,5 +1,9 @@
 # Tablo Lite
 
+A single page simple web UI for the Tablo OTA PVR device made by Nuvyyo LLC.
+
+| Setup | Usage | API |
+
 ## Setup
 
 The first time you load the Tablo Lite web page in a web browser, the Tablo Lite will prompt you to enter the IP Address of the Tablo device. Enter the IPv4 address in the typical xxx.xxx.xxx.xxx notation. The IP address entered will be saved in a cookie in the web browser for future use and the display will switch to the "home" screen.
