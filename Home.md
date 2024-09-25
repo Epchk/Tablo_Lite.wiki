@@ -2,8 +2,13 @@
 
 A single page simple web UI for the Tablo OTA PVR device made by Nuvyyo LLC.
 
-| [[Setup]] | [[Usage]] | [[Tablo REST API Notes]] | [[tablo_ota API]] |
-|---|---|---|---|
+* [[Setup]]
+* [[Usage]]
+
+## Developer Resources
+
+* [[Tablo REST API Notes]]
+* [[tablo_ota API]]
 
 ## Copyright
 
