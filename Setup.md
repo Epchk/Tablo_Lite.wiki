@@ -6,8 +6,8 @@ You can also set a URL of a guide data service of your choice. This will be the 
 
 
 - https://www.ontvtonight.com/ca/guide/
--    https://www.tvpassport.com/tv-listings
--    https://tvlistings.zap2it.com/
+- https://www.tvpassport.com/tv-listings
+- https://tvlistings.zap2it.com/
 
 If you need to rerun the setup, delete the cookie.
 
