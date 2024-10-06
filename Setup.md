@@ -2,6 +2,13 @@
 
 The first time you load the Tablo Lite web page in a web browser, the Tablo Lite will prompt you to enter the IP Address of the Tablo device. Enter the IPv4 address in the typical xxx.xxx.xxx.xxx notation. The IP address entered will be saved in a cookie in the web browser for future use and the display will switch to the "home" screen.
 
+You can also set a URL of a guide data service of your choice. This will be the link you are sent to when you choose "guide data" from the "home" section. Some examples:
+
+
+- https://www.ontvtonight.com/ca/guide/
+-    https://www.tvpassport.com/tv-listings
+-    https://tvlistings.zap2it.com/
+
 If you need to rerun the setup, delete the cookie.
 
 ### Fully Offline
