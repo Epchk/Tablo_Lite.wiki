@@ -11,6 +11,6 @@ tablo [list | get {rec_id} {title} | details {rec_id} | address | help]
 
 # Requirements
 
-* bash
-* wget
-* ffmpeg
+* bash - https://www.gnu.org/software/bash/
+* wget - https://www.gnu.org/software/wget/
+* ffmpeg - https://ffmpeg.org/
